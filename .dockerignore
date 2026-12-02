@@ -1,0 +1,12 @@
+# The bot image is built from the repository root (it needs table/data/cards.json),
+# so keep everything else out of its build context.
+.git
+.gitignore
+README.md
+NOTICE.md
+LICENSE
+docker-compose.yml
+table/*
+!table/data
+table/data/*
+!table/data/cards.json

@@ -1,0 +1,6 @@
+Base: ../khazix_ascjun_stuttgart.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../khazix_ascjun_stuttgart.txt; this file applies its # HYPOTHESIS block.
+# Battlefield only. Forbidding Waste: used by both other Kha'Zix lists (orlando-showdown-2026-3, sacramento-32).
+-1 Star Spring
++1 Forbidding Waste

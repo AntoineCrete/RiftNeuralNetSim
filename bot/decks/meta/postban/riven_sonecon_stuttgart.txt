@@ -1,0 +1,24 @@
+Base: ../riven_sonecon_stuttgart_PREBAN.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../riven_sonecon_stuttgart_PREBAN.txt; this file applies its # HYPOTHESIS block.
+# VERY LOW CONFIDENCE: the deck loses its chosen champion; a real post-ban Riven is a rebuild.
+# Champion -> Riven, Deserter (the only other Riven seen in a real list: 1 sideboard copy,
+#   sacramento-16). Alternative not used here: Riven, Shattered (pairs with Blade of the Exile).
+# Stellacorn Herder -> 3 The Good Stuff (DiamondHat, 3rd Stuttgart, rc-stuttgart-2026-3).
+# Zhonya's Hourglass -> third copy of Defy / Blitzcrank, Impassive / Tideturner (sacramento-14 and sacramento-18).
+# Battlefields -> Rakelstake (Orlando 1st/2nd), Forge of the Fluft (rc-stuttgart-2026-15).
+Champion:
++1 Riven, Deserter
+MainDeck:
+-1 Riven, Broken Blade
++1 Riven, Deserter
+-3 Stellacorn Herder
++3 The Good Stuff
+-3 Zhonya's Hourglass
++1 Defy
++1 Blitzcrank, Impassive
++1 Tideturner
+-1 Emperor's Dais
++1 Rakelstake
+-1 Star Spring
++1 Forge of the Fluft

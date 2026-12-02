@@ -1,0 +1,51 @@
+# Source: https://playriftbound.com/en-us/news/organizedplay/best-ofs-for-the-european-championship/
+# Player / event / placement / date: CTCG DZiden / Stuttgart Regional Championship (Standard Constructed, 315 players), 2026-11-06..08 / 5th (10-3-0), best Kai'Sa of 52
+# Banned cards in this list (ban of 2026-11-23): 3x Brynhir Thundersong (MainDeck)
+# List copied unchanged from the source (pre-ban). Fetched 2026-11-17.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+# Cross-check: same list on https://riftwatch.gg/decks/rc-stuttgart-2026-5/ -> IDENTICAL
+Legend:
+1 Kai'Sa, Daughter of the Void
+Champion:
+1 Kai'Sa, Survivor
+MainDeck:
+1 Bellows Breath
+3 Bilgewater Tracker
+1 Brittle Steel
+3 Brynhir Thundersong
+3 Falling Star
+3 Hextech Ray
+2 Lecturing Yordle
+3 Noxus Hopeful
+3 Plundering Poro
+2 Singularity
+2 Smoke Screen
+3 Stupefy
+3 Temporal Breach
+2 The Empyrean
+3 Thousand-Tailed Watcher
+2 Time Warp
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+Rune Pool:
+6 Fury Rune
+6 Mind Rune
+Sideboard:
+1 Bellows Breath
+1 Brittle Steel
+1 Decree of Insight
+3 Decree of Rage
+2 Ferrous Forerunner
+1 Sprite Fountain
+1 The Empyrean
+
+# ======================================================================
+# HYPOTHESIS (NOT APPLIED - the list above is the real pre-ban list, unchanged)
+# No post-ban (after 2026-11-13) list could be fetched for this legend as of 2026-11-17.
+# Replace 3 Brynhir Thundersong. Candidates seen in REAL Radiance Kai'Sa lists:
+#   Watchful Sentry - main deck in 5 of 9 Kai'Sa lists, e.g. darkchri99 9th Stuttgart (riftwatch.gg/decks/rc-stuttgart-2026-9/)
+#   2 Ferrous Forerunner - this player's own sideboard
+#   +1 Bellows Breath / +1 The Empyrean - this player's own sideboard
+# Note: sacramento-10 already ran only 2 Brynhir main (1 in sideboard).

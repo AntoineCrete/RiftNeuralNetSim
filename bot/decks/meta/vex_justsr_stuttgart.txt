@@ -1,0 +1,57 @@
+# Source: https://playriftbound.com/en-us/news/organizedplay/best-ofs-for-the-european-championship/
+# Player / event / placement / date: JustSR / Stuttgart Regional Championship (Standard Constructed, 315 players), 2026-11-06..08 / 196th, best Vex of 2 (official Best-Of list)
+# Banned cards in this list (ban of 2026-11-23): 1x Zhonya's Hourglass (MainDeck)
+# List copied unchanged from the source (pre-ban). Fetched 2026-11-17.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+# Spelling note: the official article prints "Hunter's Circle"; written here as "Hunters' Circle" (card RAD-163 as spelled on riftwatch.gg and in the simulator registry). No other change.
+Legend:
+1 Vex, Gloomist
+Champion:
+1 Vex, Apathetic
+MainDeck:
+1 An Offer You Can't Refuse
+3 Astral Heron
+1 Back Off
+1 Baron Nashor
+2 Bedeviling Stranger
+1 Blitzcrank, Impassive
+2 Boots of Swiftness
+3 Defy
+1 Discipline
+1 Edge of Night
+1 Gust
+1 Kharox
+1 Not So Fast
+1 Ravenbloom Prefect
+1 Rebuke
+2 Scuttle Crab
+3 Sneaky Deckhand
+1 Star-Crossed
+3 Steel Paws
+3 Switcheroo
+2 The Good Stuff
+3 Tornado Warrior
+1 Zhonya's Hourglass
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+Rune Pool:
+6 Calm Rune
+6 Chaos Rune
+Sideboard:
+1 Decree of Focus
+1 Evelynn, Entrancing
+1 Gust
+1 Hush
+1 Not So Fast
+1 Ravenbloom Prefect
+1 Star-Crossed
+1 Tideturner
+2 Tomb-Raider Barbara
+
+# ======================================================================
+# HYPOTHESIS (NOT APPLIED - the list above is the real pre-ban list, unchanged)
+# No post-ban (after 2026-11-13) list could be fetched for this legend as of 2026-11-17.
+# Replace 1 Zhonya's Hourglass. Candidates: Evelynn, Entrancing or Tideturner (own sideboard; both main-deck cards in
+#   Mord's Zhonya-free Vex list riftwatch.gg/decks/melbourne-showdown-2026-12/).

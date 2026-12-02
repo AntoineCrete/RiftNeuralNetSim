@@ -1,0 +1,7 @@
+Base: ../kaisa_frosty_orlando.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../kaisa_frosty_orlando.txt; this file applies its # HYPOTHESIS block.
+# Watchful Sentry: main deck in 5 of 9 real Radiance Kai'Sa lists (e.g. rc-stuttgart-2026-9).
+# Assumption: a straight 3-for-3 swap.
+-3 Brynhir Thundersong
++3 Watchful Sentry

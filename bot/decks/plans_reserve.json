@@ -1,0 +1,13 @@
+{
+ "vex_justsr_stuttgart": {
+  "Zed, Master of Shadows": {
+   "swaps": "-1 Ravenbloom Prefect, +1 Not So Fast",
+   "gain": 3.8,
+   "ci": [
+    0.6,
+    7.0
+   ],
+   "matches": 600
+  }
+ }
+}

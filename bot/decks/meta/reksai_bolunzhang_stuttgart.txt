@@ -1,0 +1,38 @@
+# Source: https://riftwatch.gg/decks/rc-stuttgart-2026-16/
+# Player / event / placement / date: Bolun Zhang / Stuttgart Regional Championship (Standard Constructed, 315 players), 2026-11-06..08 / 16th (8-3-1)
+# Banned cards in this list (ban of 2026-11-23): none
+# List copied unchanged from the source (pre-ban). Fetched 2026-11-17.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+Legend:
+1 Rek'Sai, Void Burrower
+Champion:
+1 Rek'Sai, Breacher
+MainDeck:
+3 Carrion Dredger
+3 Inferna
+3 Trifarian Captain
+3 Bilgewater Tracker
+3 Faithful Manufactor
+1 Grim Apothecary
+1 Hunting Dog
+3 Rengar, Pouncing
+3 Shimmering Swimmer
+3 Noxus Hopeful
+3 Undertitan
+3 Concert Poster
+1 Long Sword
+3 Cull the Weak
+3 Falling Star
+Battlefields:
+1 Hunters' Circle
+1 Ruined Monastery
+1 The Candlelit Sanctum
+Rune Pool:
+8 Fury Rune
+4 Order Rune
+Sideboard:
+2 Decree of Rage
+1 Brittle Steel
+2 Decree of Unity
+3 Ashe, Focused
+2 Mordekaiser, Dominating

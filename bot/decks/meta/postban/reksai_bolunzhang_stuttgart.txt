@@ -1,0 +1,2 @@
+Base: ../reksai_bolunzhang_stuttgart.txt
+# Legal as is under the ban list of 2026-11-23: REAL list, no change (alias so that postban/ is the complete set).

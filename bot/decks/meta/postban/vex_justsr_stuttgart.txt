@@ -1,0 +1,9 @@
+Base: ../vex_justsr_stuttgart.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../vex_justsr_stuttgart.txt; this file applies its # HYPOTHESIS block.
+# Evelynn, Entrancing moved up from this player's sideboard (3 copies main in Mord's
+# Zhonya-free Vex list, melbourne-showdown-2026-12; sideboard drops to 9).
+-1 Zhonya's Hourglass
++1 Evelynn, Entrancing
+Sideboard:
+-1 Evelynn, Entrancing

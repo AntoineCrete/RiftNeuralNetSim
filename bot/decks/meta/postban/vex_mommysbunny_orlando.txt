@@ -1,0 +1,8 @@
+Base: ../vex_mommysbunny_orlando.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../vex_mommysbunny_orlando.txt; this file applies its # HYPOTHESIS block.
+# Mord's Zhonya-free Vex list (melbourne-showdown-2026-12) runs 3 Evelynn, Entrancing and
+# 2 Boots of Swiftness in those roles: Evelynn 1 -> 3, Boots 2 -> 3. Suggestion only.
+-3 Zhonya's Hourglass
++2 Evelynn, Entrancing
++1 Boots of Swiftness

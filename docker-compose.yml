@@ -1,0 +1,46 @@
+# Rift Showdown with bot opponents.
+#
+#   docker compose up --build              the table and 2 bots on http://localhost:8090
+#   BOTS=4 docker compose up --build       four bots, so four rooms to choose from
+#   PORT=9000 docker compose up --build    serve the table on another port
+#
+# The first build compiles the table (Rust client to WebAssembly, then the server) and
+# downloads PyTorch for the bot: several minutes. Later builds reuse the cache.
+
+# One fixed project name: a copy of this folder anywhere else replaces the running one
+# instead of fighting it for the port.
+name: riftneuralnetsim
+
+services:
+  table:
+    build: ./table
+    image: rift-showdown:local
+    ports:
+      - "${PORT:-8090}:8080"
+    # The card-image cache has to be writable by the image's unprivileged user.
+    # Keeping it in RAM avoids any host-side setup; it refills itself after a restart.
+    environment:
+      RIFT_IMG_CACHE: /tmp/imgcache
+    tmpfs:
+      - /tmp:size=512m,mode=1777
+    restart: unless-stopped
+
+  bot:
+    # Root context: the bot reads table/data/cards.json. See bot/Dockerfile.
+    build:
+      context: .
+      dockerfile: bot/Dockerfile
+    image: rift-neural-net-sim-bot:local
+    depends_on:
+      - table
+    deploy:
+      replicas: ${BOTS:-2}
+    environment:
+      TABLE_URL: ws://table:8080/ws
+      BOT_DECK: ${BOT_DECK:-kaisa}
+      HUMAN_DECK: ${HUMAN_DECK:-vex}
+      BOT_LEVEL: ${BOT_LEVEL:-8}
+      # Only so the bot can print the link to open: same port as the table above.
+      PUBLIC_PORT: ${PORT:-8090}
+    # A bot that dies mid-game comes back and resumes it; one that is killed stays down.
+    restart: unless-stopped

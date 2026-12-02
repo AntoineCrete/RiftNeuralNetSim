@@ -1,0 +1,31 @@
+{
+  "note": "Riftbound Standard ban list (every printing of a card is banned). Names as in riftbound/data/cards/all_cards.json. Source: Riot announcement of 2026-11-13 (Dave Guskin), effective 2026-11-23; official list at riftbound.leagueoflegends.com/en-us/rules-hub/. The 2v2 Constructed list adds Master Yi Wuju Bladesman (Starter Legend), not listed here. The deck loader still only warns on banned cards; decks_txt validation rejects them.",
+  "effective": "2026-11-23",
+  "updated": "2026-11-17",
+  "cards": [
+    "Called Shot",
+    "Scrapheap",
+    "Draven Vanquisher",
+    "Fight or Flight",
+    "Stealthy Pursuer",
+    "Ekko Recurrent",
+    "Stacked Deck",
+    "Riven Broken Blade",
+    "Zhonya's Hourglass",
+    "Stellacorn Herder",
+    "Nocturne Horrifying",
+    "Rhasa the Sunderer",
+    "Brynhir Thundersong",
+    "Dazzling Aurora",
+    "Baited Hook"
+  ],
+  "battlefields": [
+    "The Dreaming Tree",
+    "Obelisk of Power",
+    "Reaver's Row",
+    "Aspirant's Climb",
+    "The Arena's Greatest",
+    "Emperor's Dais",
+    "Star Spring"
+  ]
+}

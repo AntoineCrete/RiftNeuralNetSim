@@ -1,0 +1,7 @@
+Base: ../jayce_pjax91_stuttgart.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../jayce_pjax91_stuttgart.txt; this file applies its # HYPOTHESIS block.
+# Wages of Pain x3: seen in a real Jayce list (riftwatch.gg/decks/sacramento-190/).
+# Low confidence: Aurora was the engine fetching Elder Dragon; the deck likely needs a rebuild.
+-3 Dazzling Aurora
++3 Wages of Pain

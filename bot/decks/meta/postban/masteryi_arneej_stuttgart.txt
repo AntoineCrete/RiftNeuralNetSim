@@ -1,0 +1,13 @@
+Base: ../masteryi_arneej_stuttgart.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../masteryi_arneej_stuttgart.txt; this file applies its # HYPOTHESIS block.
+# Zhonya slots: 1 Onslaught + 1 Rampage moved up from this player's sideboard (guess, no
+# Zhonya-free Master Yi list exists; sideboard drops to 8). Star Spring -> Vilemaw's Lair (Falo, sacramento-45).
+-2 Zhonya's Hourglass
++1 Onslaught
++1 Rampage
+-1 Star Spring
++1 Vilemaw's Lair
+Sideboard:
+-1 Onslaught
+-1 Rampage

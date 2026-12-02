@@ -1,0 +1,25 @@
+Copyright (c) 2026 Antoine Crête. All rights reserved.
+
+Everything in this directory -- the trained network, the rules engine, the code that
+drives them and the deck lists -- is not open source and is not covered by the MIT
+licence that applies to the rest of this repository.
+
+You are allowed to:
+
+  - run it, as it is, to play against the bot with the table in this repository;
+  - keep it where it is: copy, fork or mirror this repository with this directory in
+    it, unchanged and with this notice.
+
+You are not allowed to, without written permission from the copyright holder:
+
+  - distribute any part of this directory on its own, or as part of anything other
+    than this project;
+  - modify it, or build anything else on top of it;
+  - decompile, disassemble or otherwise try to recover its source, its design or the
+    values inside the network.
+
+If you would like to do any of that, ask -- the answer may well be yes.
+
+THIS DIRECTORY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH IT OR ITS USE.

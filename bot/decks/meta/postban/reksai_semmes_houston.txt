@@ -1,0 +1,38 @@
+# Source: https://riftwatch.gg/decks/ccs-50-000-riftbound-invitational-event-lcqs-2026-11-14-28/ (deck.txt)
+# Player / event / placement / date: Jacob Semmes / CCS $50,000 Riftbound Invitational Event + LCQs, Houston (92 players), 2026-11-14 / 28th (4-3-0)
+# Banned cards in this list (ban of 2026-11-23): none - REAL list, legal post-ban as is
+# List copied unchanged from the source. Fetched 2026-11-24.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+Legend:
+1 Rek'Sai, Void Burrower
+Champion:
+1 Rek'Sai, Breacher
+MainDeck:
+3 Bilgewater Tracker
+3 Carrion Dredger
+3 Concert Poster
+3 Cull the Weak
+3 Faithful Manufactor
+3 Falling Star
+1 Grim Apothecary
+1 Hunting Dog
+3 Inferna
+1 Long Sword
+3 Noxus Hopeful
+3 Rengar, Pouncing
+3 Shimmering Swimmer
+3 Trifarian Captain
+3 Undertitan
+Battlefields:
+1 Hunters' Circle
+1 Ruined Monastery
+1 The Candlelit Sanctum
+Rune Pool:
+8 Fury Rune
+4 Order Rune
+Sideboard:
+3 Ashe, Focused
+1 Brittle Steel
+2 Decree of Rage
+2 Decree of Unity
+2 Mordekaiser, Dominating

@@ -1,0 +1,51 @@
+# Source: https://riftwatch.gg/decks/rc-stuttgart-2026-140/
+# Player / event / placement / date: Arneej / Stuttgart Regional Championship (Standard Constructed, 315 players), 2026-11-06..08 / 140th (record not shown) - Wuju Bladesman legend, most recent list
+# Banned cards in this list (ban of 2026-11-23): 2x Zhonya's Hourglass (MainDeck); 1x Star Spring (Battlefields)
+# List copied unchanged from the source (pre-ban). Fetched 2026-11-17.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+Legend:
+1 Master Yi, Wuju Bladesman
+Champion:
+1 Master Yi, Tempered
+MainDeck:
+3 Legion Marauder
+3 Lonely Poro
+3 Pit Rookie
+3 First Mate
+1 Tomb-Raider Barbara
+3 Rengar, Trophy Hunter
+2 Elnuk Herd
+2 Ruin Runner
+2 Zhonya's Hourglass
+3 Charm
+2 Defy
+2 En Garde
+3 Punch First
+1 Sabotage
+3 Discipline
+2 Rampage
+1 Onslaught
+Battlefields:
+1 Abandoned Hall
+1 Grove of the God-Willow
+1 Star Spring
+Rune Pool:
+7 Body Rune
+5 Calm Rune
+Sideboard:
+1 Decree of Focus
+2 Decree of Strength
+1 Hush
+1 Skyward Strike
+1 Alpha Strike
+1 Disarming Rake
+1 Rampage
+1 Onslaught
+1 Irelia, Fervent
+
+# ======================================================================
+# HYPOTHESIS (NOT APPLIED - the list above is the real pre-ban list, unchanged)
+# No post-ban (after 2026-11-13) list could be fetched for this legend as of 2026-11-17.
+# Replace 2 Zhonya's Hourglass + Star Spring. Every Radiance Master Yi list on riftwatch runs 2-3 Zhonya, so no direct evidence.
+#   Zhonya slots: +1 Onslaught / +1 Rampage (both already in this player's sideboard) - guess, not evidence.
+#   Star Spring -> Vilemaw's Lair (Falo, riftwatch.gg/decks/sacramento-45/, same legend).

@@ -1,0 +1,11 @@
+Base: ../kennen_evansrhim_stuttgart.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../kennen_evansrhim_stuttgart.txt; this file applies its # HYPOTHESIS block.
+# 6 banned slots -> On Curve Willy's main-deck cards (8th, same event, rc-stuttgart-2026-8)
+# + 1 more Fizz, Trickster (already 1 main + 1 sideboard in this list). Low confidence:
+# no legal real Kennen list exists.
+-3 Nocturne, Horrifying
+-3 Rhasa the Sunderer
++3 Tail-Cloaked Matriarch
++2 Tornado Warrior
++1 Fizz, Trickster

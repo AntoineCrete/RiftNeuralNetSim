@@ -1,0 +1,13 @@
+Base: ../masteryi_falo_sacramento.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../masteryi_falo_sacramento.txt; this file applies its # HYPOTHESIS block.
+# Zhonya slots: 1 Charm + 1 Sabotage moved up from this player's sideboard (guess; sideboard
+# drops to 8). Emperor's Dais -> Abandoned Hall (Arneej, rc-stuttgart-2026-140).
+-2 Zhonya's Hourglass
++1 Charm
++1 Sabotage
+-1 Emperor's Dais
++1 Abandoned Hall
+Sideboard:
+-1 Charm
+-1 Sabotage

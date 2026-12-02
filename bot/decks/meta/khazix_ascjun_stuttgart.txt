@@ -1,0 +1,52 @@
+# Source: https://playriftbound.com/en-us/news/organizedplay/best-ofs-for-the-european-championship/
+# Player / event / placement / date: ASC JUN / Stuttgart Regional Championship (Standard Constructed, 315 players), 2026-11-06..08 / 103rd (3-2-1 per riftwatch), best Kha'Zix of 2 (official Best-Of list)
+# Banned cards in this list (ban of 2026-11-23): 1x Star Spring (Battlefields)
+# List copied unchanged from the source (pre-ban). Fetched 2026-11-17.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+# Cross-check: same list on https://riftwatch.gg/decks/rc-stuttgart-2026-103/ -> IDENTICAL
+Legend:
+1 Kha'Zix, Voidreaver
+Champion:
+1 Kha'Zix, Mutating Horror
+MainDeck:
+1 An Offer You Can't Refuse
+1 Bedeviling Stranger
+1 Edge of Night
+1 Evelynn, Entrancing
+3 Fizz, Trickster
+1 Grim Resolve
+2 Gust
+3 Irresistible Faefolk
+3 Punch First
+2 Rampage
+3 Reckless Innovator
+2 Rengar, Trophy Hunter
+1 Sabotage
+3 Shadow Order Disciple
+2 Star-Crossed
+1 Switcheroo
+1 Tail-Cloaked Matriarch
+1 Traveling Merchant
+2 Vex, Apathetic
+3 Void Assault
+2 Zed, Without a Sound
+Battlefields:
+1 Packed Amphitheater
+1 Sandswept Tomb
+1 Star Spring
+Rune Pool:
+6 Body Rune
+6 Chaos Rune
+Sideboard:
+1 An Offer You Can't Refuse
+2 Decree of Strength
+1 Rampage
+2 Ravenbloom Prefect
+2 Sabotage
+1 Switcheroo
+1 Unyielding Spirit
+
+# ======================================================================
+# HYPOTHESIS (NOT APPLIED - the list above is the real pre-ban list, unchanged)
+# No post-ban (after 2026-11-13) list could be fetched for this legend as of 2026-11-17.
+# Replace Star Spring (battlefield) -> Forbidding Waste (used by both other Kha'Zix lists: orlando-showdown-2026-3, sacramento-32).

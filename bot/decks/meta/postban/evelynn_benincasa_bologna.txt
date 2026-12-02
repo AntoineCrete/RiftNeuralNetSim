@@ -1,0 +1,44 @@
+# Source: https://riftwatch.gg/decks/demacia-league-bologna-2026-11-21-3/ (deck.txt)
+# Player / event / placement / date: G. Benincasa / Demacia League Bologna (406 players, constructed), 2026-11-21 / Top 4
+# Banned cards in this list (ban of 2026-11-23): none - REAL list, legal post-ban as is
+# List copied unchanged from the source. Fetched 2026-11-24.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+Legend:
+1 Evelynn, Agony's Embrace
+Champion:
+1 Evelynn, Entrancing
+MainDeck:
+2 Bedeviling Stranger
+1 Evelynn, Entrancing
+1 Fizz, Trickster
+3 Gutter Guardian
+2 Pyke, Returned
+2 Reckless Innovator
+1 Momentary Companion
+3 Vex, Apathetic
+2 K'Sante, Courageous
+3 Rengar, Trophy Hunter
+1 Ruin Runner
+2 Boots of Swiftness
+2 Edge of Night
+2 The Good Stuff
+2 Gust
+2 Punch First
+2 Switcheroo
+3 Hold 'Em
+2 Rampage
+1 Star-Crossed
+Battlefields:
+1 Bandle Scouts' Academy
+1 Rakelstake
+1 Startipped Peak
+Rune Pool:
+6 Body Rune
+6 Chaos Rune
+Sideboard:
+2 Decree of Strength
+2 Sabotage
+2 An Offer You Can't Refuse
+1 Rampage
+2 Graves, Blasting Through
+1 Ruin Runner

@@ -1,0 +1,11 @@
+Base: ../masteryi_wujumaster_tacodog_melbourne.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../masteryi_wujumaster_tacodog_melbourne.txt; this file applies its # HYPOTHESIS block.
+# Zhonya slots: 1 Repulse + 2 Unyielding Spirit moved up from this player's sideboard
+# (guess, no evidence: both Wuju Master lists run 3 Zhonya; sideboard drops to 7).
+-3 Zhonya's Hourglass
++1 Repulse
++2 Unyielding Spirit
+Sideboard:
+-1 Repulse
+-2 Unyielding Spirit

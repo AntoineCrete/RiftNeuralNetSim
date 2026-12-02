@@ -1,0 +1,6 @@
+Base: ../khazix_xsimo_orlando.txt
+# POST-BAN HYPOTHESIS (ban list of 2026-11-23) - NOT a real tournament list.
+# The real pre-ban list is ../khazix_xsimo_orlando.txt; this file applies its # HYPOTHESIS block.
+# Battlefield only. Packed Amphitheater: used by ASC JUN (rc-stuttgart-2026-103).
+-1 Star Spring
++1 Packed Amphitheater

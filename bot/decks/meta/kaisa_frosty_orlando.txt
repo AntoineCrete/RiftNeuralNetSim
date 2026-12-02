@@ -1,0 +1,46 @@
+# Source: https://riftwatch.gg/decks/orlando-showdown-2026-4/
+# Player / event / placement / date: Frosty / Orlando Showdown (556 players), 2026-10-31..11-01 / 4th (10-2-1)
+# Banned cards in this list (ban of 2026-11-23): 3x Brynhir Thundersong (MainDeck)
+# List copied unchanged from the source (pre-ban). Fetched 2026-11-17.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+Legend:
+1 Kai'Sa, Daughter of the Void
+Champion:
+1 Kai'Sa, Survivor
+MainDeck:
+3 Bilgewater Tracker
+3 Lecturing Yordle
+3 Noxus Hopeful
+3 Brynhir Thundersong
+3 Thousand-Tailed Watcher
+2 The Empyrean
+2 Bellows Breath
+3 Hextech Ray
+3 Stupefy
+1 Brittle Steel
+3 Falling Star
+2 Smoke Screen
+3 Temporal Breach
+1 Consult the Past
+2 Singularity
+2 Time Warp
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+Rune Pool:
+7 Fury Rune
+5 Mind Rune
+Sideboard:
+1 Bellows Breath
+3 Decree of Rage
+1 Retreat
+1 Brittle Steel
+2 Thermo Beam
+2 Ferrous Forerunner
+
+# ======================================================================
+# HYPOTHESIS (NOT APPLIED - the list above is the real pre-ban list, unchanged)
+# No post-ban (after 2026-11-13) list could be fetched for this legend as of 2026-11-17.
+# Replace 3 Brynhir Thundersong. Candidates: Watchful Sentry (5 of 9 Kai'Sa lists, e.g. riftwatch.gg/decks/rc-stuttgart-2026-9/),
+#   2 Ferrous Forerunner / Thermo Beam (this player's own sideboard).

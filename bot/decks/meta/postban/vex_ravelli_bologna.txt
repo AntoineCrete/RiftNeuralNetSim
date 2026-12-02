@@ -1,0 +1,47 @@
+# Source: https://riftwatch.gg/decks/demacia-league-bologna-2026-11-21-2/ (deck.txt)
+# Player / event / placement / date: S. Ravelli / Demacia League Bologna (406 players, constructed), 2026-11-21 / 2nd
+# Banned cards in this list (ban of 2026-11-23): none - REAL list, legal post-ban as is
+# List copied unchanged from the source. Fetched 2026-11-24.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+Legend:
+1 Vex, Gloomist
+Champion:
+1 Vex, Apathetic
+MainDeck:
+3 Steel Paws
+3 Bedeviling Stranger
+2 Scuttle Crab
+1 Janna, Savior
+2 Pyke, Returned
+3 Sneaky Deckhand
+3 Tornado Warrior
+1 Blitzcrank, Impassive
+1 Kharox
+3 Astral Heron
+1 Baron Nashor
+2 Boots of Swiftness
+2 The Good Stuff
+3 Defy
+1 Gust
+1 Abandon
+1 Discipline
+1 Rebuke
+3 Switcheroo
+1 Back Off
+1 Star-Crossed
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+Rune Pool:
+6 Calm Rune
+6 Chaos Rune
+Sideboard:
+2 Decree of Focus
+1 Gust
+1 Hush
+1 An Offer You Can't Refuse
+1 Not So Fast
+1 Star-Crossed
+2 Tomb-Raider Barbara
+1 Vilemaw

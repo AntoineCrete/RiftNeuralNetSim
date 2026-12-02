@@ -1,0 +1,37 @@
+# Source: https://riftwatch.gg/decks/demacia-league-bologna-2026-11-21-6/ (deck.txt)
+# Player / event / placement / date: M. Valdinosi / Demacia League Bologna (406 players, constructed), 2026-11-21 / Top 8
+# Banned cards in this list (ban of 2026-11-23): none - REAL list, legal post-ban as is
+# List copied unchanged from the source. Fetched 2026-11-24.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 7
+Legend:
+1 Rek'Sai, Void Burrower
+Champion:
+1 Rek'Sai, Breacher
+MainDeck:
+3 Carrion Dredger
+3 Inferna
+3 Trifarian Captain
+3 Bilgewater Tracker
+3 Faithful Manufactor
+1 Hunting Dog
+2 Rengar, Pouncing
+3 Shimmering Swimmer
+3 Noxus Hopeful
+2 Undertitan
+2 Blood Rush
+2 Cleave
+3 Cull the Weak
+3 Falling Star
+3 Imperial Decree
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 The Candlelit Sanctum
+Rune Pool:
+6 Fury Rune
+6 Order Rune
+Sideboard:
+2 Brittle Steel
+1 Decree of Unity
+3 Long Sword
+1 Salvage

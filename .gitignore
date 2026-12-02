@@ -1,0 +1,12 @@
+/table/target
+/table/dist
+/table/.tools
+/table/e2e/node_modules
+/table/e2e/screenshots
+/table/data/imgcache
+/table/data/accounts.db*
+/table/env.sh
+__pycache__/
+*.pyc
+# The bot ships byte-compiled.
+!/bot/app/**/*.pyc

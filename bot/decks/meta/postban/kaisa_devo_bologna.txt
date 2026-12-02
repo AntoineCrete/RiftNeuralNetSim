@@ -1,0 +1,43 @@
+# Source: https://riftwatch.gg/decks/demacia-league-bologna-2026-11-21-7/ (deck.txt)
+# Player / event / placement / date: C. Devo / Demacia League Bologna (406 players, constructed), 2026-11-21 / Top 8
+# Banned cards in this list (ban of 2026-11-23): none - REAL list, legal post-ban as is
+# List copied unchanged from the source. Fetched 2026-11-24.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+Legend:
+1 Kai'Sa, Daughter of the Void
+Champion:
+1 Kai'Sa, Survivor
+MainDeck:
+3 Plundering Poro
+3 Watchful Sentry
+3 Bilgewater Tracker
+3 Lecturing Yordle
+2 Noxus Hopeful
+2 Ferrous Forerunner
+3 Thousand-Tailed Watcher
+2 The Empyrean
+2 Bellows Breath
+3 Hextech Ray
+3 Stupefy
+3 Falling Star
+1 Get Excited!
+2 Smoke Screen
+1 Temporal Breach
+1 Sky Splitter
+2 Time Warp
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+Rune Pool:
+7 Fury Rune
+5 Mind Rune
+Sideboard:
+1 Decree of Insight
+2 Brittle Steel
+1 Get Excited!
+1 Sprite Fountain
+2 Pickpocket
+1 Ferrous Forerunner
+1 Singularity
+1 The Empyrean

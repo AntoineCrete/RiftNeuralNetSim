@@ -1,0 +1,47 @@
+# Source: https://playriftbound.com/en-us/news/organizedplay/best-ofs-for-the-european-championship/
+# Player / event / placement / date: Pjax91 / Stuttgart Regional Championship (Standard Constructed, 315 players), 2026-11-06..08 / 27th (7-3-2 per riftwatch standings), best Jayce of 5
+# Banned cards in this list (ban of 2026-11-23): 3x Dazzling Aurora (MainDeck)
+# List copied unchanged from the source (pre-ban). Fetched 2026-11-17.
+# Counts: champion 1 + main 39 = 40; battlefields 3; runes 12; sideboard 10
+Legend:
+1 Jayce, Defender of Tomorrow
+Champion:
+1 Jayce, Brilliant Inventor
+MainDeck:
+1 Avalanche
+3 Bellows Breath
+3 Catalyst of Aeons
+3 Clairvoyance
+3 Dazzling Aurora
+3 Dredge Up
+3 Elder Dragon
+3 Flurry of Blades
+3 Garbage Grabber
+3 Gutter Palace
+3 Mobilize
+3 Platewyrm Egg
+1 Progress Day
+2 Repulse
+1 Sabotage
+1 Temporal Breach
+Battlefields:
+1 Dragon Roost
+1 Forgotten Monument
+1 Sigil of the Storm
+Rune Pool:
+7 Body Rune
+5 Mind Rune
+Sideboard:
+2 Deadly Flourish
+3 Disposal Order
+2 Rocket Barrage
+1 Sabotage
+2 Sprite Burst
+
+# ======================================================================
+# HYPOTHESIS (NOT APPLIED - the list above is the real pre-ban list, unchanged)
+# No post-ban (after 2026-11-13) list could be fetched for this legend as of 2026-11-17.
+# Replace 3 Dazzling Aurora. No Aurora-free Radiance Jayce list exists (all 3 riftwatch lists run 3).
+#   Candidates seen in real Jayce lists: 3 Wages of Pain + 1 Portable Portal (riftwatch.gg/decks/sacramento-190/),
+#   Sabotage / Sprite Burst (own sideboard). Riot's ban text says Aurora was the engine fetching Elder Dragon,
+#   so this deck likely loses its core plan - treat any patched version as low-confidence.

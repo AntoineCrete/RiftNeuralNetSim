@@ -1,0 +1,46 @@
+# What someone gets on a clean machine when they follow the README: a cold build, the table
+# answering, both bots waiting in a room, and one full game played against a bot.
+name: first start
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start (what play.sh and play.bat run)
+        run: docker compose up --build -d
+      - name: The table answers
+        run: |
+          for i in $(seq 60); do
+            if curl -fs http://localhost:8090/healthz; then exit 0; fi
+            sleep 2
+          done
+          docker compose logs
+          exit 1
+      - name: Both bots wait in a room
+        run: |
+          for i in $(seq 90); do
+            n=$(docker compose logs bot 2>&1 | grep -c 'waiting for the player' || true)
+            if [ "$n" -ge 2 ]; then exit 0; fi
+            sleep 2
+          done
+          docker compose logs
+          exit 1
+      - name: One full game against a bot
+        run: |
+          code=$(docker compose logs bot 2>&1 | grep -o 'room [A-Z0-9]*' | head -1 | cut -d' ' -f2)
+          echo "room $code"
+          timeout 900 docker run --rm --network riftneuralnetsim_default --entrypoint python \
+            rift-neural-net-sim-bot:local -u /app/scripts/showdown_arbitre.pyc \
+            --faux-humain "$code" --url ws://table:8080/ws \
+            --deck /app/decks/meta/postban/kennen_evansrhim_stuttgart.txt | tail -5
+          docker compose logs bot 2>&1 | grep 'Game over'
+      - name: Logs
+        if: always()
+        run: docker compose logs --tail 80
+      - name: Stop
+        if: always()
+        run: docker compose down
